@@ -1,0 +1,3 @@
+# fictionbetterment
+
+Initial project checkpoint.
